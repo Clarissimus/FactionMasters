@@ -117,9 +117,9 @@ const MATCHES = {
   game26: { top: p(14,'CH4MP','SH'), bot:  p(11,'excile2127','SF'), winner:14, yt: 'https://youtu.be/2bvxkB7Rc1M' },
   // Semifinals
   game27: { top: p(17,'excile2127','IV'), bot: p(12,'MajesticOnions','FK'), winner:17, yt: 'https://youtu.be/Jm1BMgDyREw' },
-  game28: { top: p(2, 'excile2127', 'FO'), bot: p(14,'CH4MP','SH') },
+  game28: { top: p(2, 'excile2127', 'FO'), bot: p(14,'CH4MP','SH'), winner:14,  yt:'https://youtu.be/ZW9Lw5kz9aY' },
   // Final
-  game29: { top: p(17,'excile2127','IV'), bot: null },
+  game29: { top: p(17,'excile2127','IV'), bot: p(14,'CH4MP','SH')  },
 };
 
 const CHAMPION = null; // set to p(seed, 'Name', 'FAC') once the season concludes
@@ -171,7 +171,7 @@ function render() {
   const w_game28 = buildMatch('game28', w_game25._topEl, w_game26._topEl, false, false);
 
   // Final
-  const w_game29 = buildMatch('game29', w_game27._topEl, w_game28._topEl, false, false);
+  const w_game29 = buildMatch('game29', w_game27._topEl, w_game28._botEl, false, false);
 
   // Position calculations
   const r2Tops = r16TopPx();
