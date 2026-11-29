@@ -52,19 +52,24 @@
       "elo": 1409
     },
     {
+      "faction": "The Filth",
+      "username": "M1ne",
+      "elo": 1394
+    },
+    {
       "faction": "Spectral Conclave",
       "username": "DeadSans",
       "elo": 1383
     },
     {
-      "faction": "The Filth",
-      "username": "AstroWild",
-      "elo": 1379
-    },
-    {
       "faction": "Cave Goblins",
       "username": "DeadSans",
       "elo": 1376
+    },
+    {
+      "faction": "Storm Goblins",
+      "username": "zavorio",
+      "elo": 1354
     },
     {
       "faction": "Deepwood Groaks",
@@ -132,14 +137,9 @@
       "elo": 1292
     },
     {
-      "faction": "Storm Goblins",
-      "username": "zavorio",
-      "elo": 1291
-    },
-    {
       "faction": "Isle Vekkid",
-      "username": "Azlarr",
-      "elo": 1271
+      "username": "ghhinman",
+      "elo": 1269
     },
     {
       "faction": "Chosen Grove",
@@ -154,7 +154,7 @@
     {
       "faction": "Mountain Vargath",
       "username": "onebe",
-      "elo": 1168
+      "elo": 1165
     },
     {
       "faction": "Polar Dwarves",
@@ -162,5 +162,5 @@
       "elo": 1148
     }
   ],
-  "fetched_at": "2026-11-28 14:48 UTC"
+  "fetched_at": "2026-11-29 14:48 UTC"
 }
