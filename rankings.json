@@ -2,14 +2,14 @@
   "season": "Season 9",
   "top_players": [
     {
-      "faction": "Cloaks",
-      "username": "glokta",
-      "elo": 1569
-    },
-    {
       "faction": "Crimson Order",
       "username": "HiddenKoji",
       "elo": 1534
+    },
+    {
+      "faction": "Cloaks",
+      "username": "glokta",
+      "elo": 1533
     },
     {
       "faction": "Drakesun Rebellion",
@@ -20,11 +20,6 @@
       "faction": "Guild Dwarves",
       "username": "SandDanGlokta",
       "elo": 1455
-    },
-    {
-      "faction": "Fallen Kingdom",
-      "username": "Dark-Thomy",
-      "elo": 1452
     },
     {
       "faction": "Phoenix Elves",
@@ -40,6 +35,11 @@
       "faction": "Sand Goblins",
       "username": "MajesticOnions",
       "elo": 1424
+    },
+    {
+      "faction": "Fallen Kingdom",
+      "username": "Dark-Thomy",
+      "elo": 1422
     },
     {
       "faction": "The Forged",
@@ -107,6 +107,11 @@
       "elo": 1327
     },
     {
+      "faction": "Isle Vekkid",
+      "username": "excile2127",
+      "elo": 1324
+    },
+    {
       "faction": "Fungal Dwarves",
       "username": "Bibadune",
       "elo": 1315
@@ -132,14 +137,9 @@
       "elo": 1292
     },
     {
-      "faction": "Isle Vekkid",
-      "username": "excile2127",
-      "elo": 1291
-    },
-    {
       "faction": "Storm Goblins",
       "username": "rdebruys83",
-      "elo": 1271
+      "elo": 1287
     },
     {
       "faction": "Chosen Grove",
@@ -162,5 +162,5 @@
       "elo": 1167
     }
   ],
-  "fetched_at": "2026-11-30 17:53 UTC"
+  "fetched_at": "2026-12-02 00:47 UTC"
 }
