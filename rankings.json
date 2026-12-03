@@ -77,6 +77,11 @@
       "elo": 1352
     },
     {
+      "faction": "Isle Vekkid",
+      "username": "excile2127",
+      "elo": 1351
+    },
+    {
       "faction": "Savanna Elves",
       "username": "SILVANAGI",
       "elo": 1345
@@ -97,19 +102,19 @@
       "elo": 1331
     },
     {
+      "faction": "Tundra Orcs",
+      "username": "Nesle",
+      "elo": 1329
+    },
+    {
       "faction": "Shimmersea Fae",
       "username": "excile2127",
       "elo": 1329
     },
     {
-      "faction": "Tundra Orcs",
-      "username": "Nesle",
-      "elo": 1327
-    },
-    {
-      "faction": "Isle Vekkid",
-      "username": "excile2127",
-      "elo": 1324
+      "faction": "Swamp Orcs",
+      "username": "CH4MP",
+      "elo": 1319
     },
     {
       "faction": "Fungal Dwarves",
@@ -127,19 +132,14 @@
       "elo": 1310
     },
     {
-      "faction": "Swamp Orcs",
-      "username": "CH4MP",
-      "elo": 1309
-    },
-    {
       "faction": "Obsidian Dwarves",
       "username": "CH4MP",
       "elo": 1292
     },
     {
       "faction": "Storm Goblins",
-      "username": "rdebruys83",
-      "elo": 1287
+      "username": "Milbo",
+      "elo": 1289
     },
     {
       "faction": "Chosen Grove",
@@ -159,8 +159,8 @@
     {
       "faction": "Mountain Vargath",
       "username": "onebe",
-      "elo": 1167
+      "elo": 1168
     }
   ],
-  "fetched_at": "2026-12-02 00:47 UTC"
+  "fetched_at": "2026-12-03 05:57 UTC"
 }
