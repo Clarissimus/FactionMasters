@@ -2,14 +2,14 @@
   "season": "Season 9",
   "top_players": [
     {
+      "faction": "Cloaks",
+      "username": "glokta",
+      "elo": 1567
+    },
+    {
       "faction": "Crimson Order",
       "username": "HiddenKoji",
       "elo": 1534
-    },
-    {
-      "faction": "Cloaks",
-      "username": "glokta",
-      "elo": 1533
     },
     {
       "faction": "Drakesun Rebellion",
@@ -17,9 +17,19 @@
       "elo": 1514
     },
     {
+      "faction": "Shadow Elves",
+      "username": "excile2127",
+      "elo": 1457
+    },
+    {
       "faction": "Guild Dwarves",
       "username": "SandDanGlokta",
       "elo": 1455
+    },
+    {
+      "faction": "Fallen Kingdom",
+      "username": "Dark-Thomy",
+      "elo": 1442
     },
     {
       "faction": "Phoenix Elves",
@@ -27,19 +37,9 @@
       "elo": 1440
     },
     {
-      "faction": "Shadow Elves",
-      "username": "Imrahil",
-      "elo": 1428
-    },
-    {
       "faction": "Sand Goblins",
       "username": "MajesticOnions",
       "elo": 1424
-    },
-    {
-      "faction": "Fallen Kingdom",
-      "username": "Dark-Thomy",
-      "elo": 1422
     },
     {
       "faction": "The Forged",
@@ -67,6 +67,11 @@
       "elo": 1376
     },
     {
+      "faction": "Isle Vekkid",
+      "username": "excile2127",
+      "elo": 1371
+    },
+    {
       "faction": "Deepwood Groaks",
       "username": "HiddenKoji",
       "elo": 1353
@@ -77,19 +82,14 @@
       "elo": 1352
     },
     {
-      "faction": "Isle Vekkid",
-      "username": "excile2127",
-      "elo": 1351
+      "faction": "Thornhold Drey",
+      "username": "MajesticOnions",
+      "elo": 1350
     },
     {
       "faction": "Savanna Elves",
       "username": "SILVANAGI",
       "elo": 1345
-    },
-    {
-      "faction": "Thornhold Drey",
-      "username": "KuKoNutz",
-      "elo": 1340
     },
     {
       "faction": "Wayfarers",
@@ -112,9 +112,19 @@
       "elo": 1329
     },
     {
+      "faction": "Eternal Council",
+      "username": "excile2127",
+      "elo": 1325
+    },
+    {
       "faction": "Swamp Orcs",
-      "username": "CH4MP",
-      "elo": 1319
+      "username": "Jerry204",
+      "elo": 1325
+    },
+    {
+      "faction": "Obsidian Dwarves",
+      "username": "david.long.974",
+      "elo": 1323
     },
     {
       "faction": "Fungal Dwarves",
@@ -122,19 +132,9 @@
       "elo": 1315
     },
     {
-      "faction": "Eternal Council",
-      "username": "TseeAiry",
-      "elo": 1314
-    },
-    {
       "faction": "Vanguards",
       "username": "Nesle",
       "elo": 1310
-    },
-    {
-      "faction": "Obsidian Dwarves",
-      "username": "CH4MP",
-      "elo": 1292
     },
     {
       "faction": "Storm Goblins",
@@ -162,5 +162,5 @@
       "elo": 1168
     }
   ],
-  "fetched_at": "2026-12-03 05:57 UTC"
+  "fetched_at": "2026-12-04 06:38 UTC"
 }
