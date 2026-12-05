@@ -4,7 +4,7 @@
     {
       "faction": "Cloaks",
       "username": "glokta",
-      "elo": 1567
+      "elo": 1573
     },
     {
       "faction": "Crimson Order",
@@ -19,7 +19,7 @@
     {
       "faction": "Shadow Elves",
       "username": "excile2127",
-      "elo": 1457
+      "elo": 1471
     },
     {
       "faction": "Guild Dwarves",
@@ -42,14 +42,14 @@
       "elo": 1424
     },
     {
-      "faction": "The Forged",
-      "username": "excile2127",
+      "faction": "Breakers",
+      "username": "Radlaz",
       "elo": 1416
     },
     {
-      "faction": "Breakers",
-      "username": "DeadSans",
-      "elo": 1409
+      "faction": "The Forged",
+      "username": "excile2127",
+      "elo": 1416
     },
     {
       "faction": "The Filth",
@@ -92,6 +92,16 @@
       "elo": 1345
     },
     {
+      "faction": "Obsidian Dwarves",
+      "username": "david.long.974",
+      "elo": 1343
+    },
+    {
+      "faction": "Eternal Council",
+      "username": "excile2127",
+      "elo": 1334
+    },
+    {
       "faction": "Wayfarers",
       "username": "Cersei",
       "elo": 1334
@@ -102,29 +112,19 @@
       "elo": 1331
     },
     {
-      "faction": "Tundra Orcs",
-      "username": "Nesle",
-      "elo": 1329
-    },
-    {
       "faction": "Shimmersea Fae",
       "username": "excile2127",
       "elo": 1329
     },
     {
-      "faction": "Eternal Council",
-      "username": "excile2127",
-      "elo": 1325
+      "faction": "Tundra Orcs",
+      "username": "Nesle",
+      "elo": 1326
     },
     {
       "faction": "Swamp Orcs",
       "username": "Jerry204",
       "elo": 1325
-    },
-    {
-      "faction": "Obsidian Dwarves",
-      "username": "david.long.974",
-      "elo": 1323
     },
     {
       "faction": "Fungal Dwarves",
@@ -162,5 +162,5 @@
       "elo": 1168
     }
   ],
-  "fetched_at": "2026-12-04 06:38 UTC"
+  "fetched_at": "2026-12-05 14:56 UTC"
 }
