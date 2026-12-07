@@ -4,7 +4,7 @@
     {
       "faction": "Cloaks",
       "username": "glokta",
-      "elo": 1573
+      "elo": 1593
     },
     {
       "faction": "Crimson Order",
@@ -19,7 +19,7 @@
     {
       "faction": "Shadow Elves",
       "username": "excile2127",
-      "elo": 1471
+      "elo": 1484
     },
     {
       "faction": "Guild Dwarves",
@@ -62,6 +62,11 @@
       "elo": 1383
     },
     {
+      "faction": "Obsidian Dwarves",
+      "username": "david.long.974",
+      "elo": 1380
+    },
+    {
       "faction": "Eternal Council",
       "username": "excile2127",
       "elo": 1378
@@ -78,8 +83,8 @@
     },
     {
       "faction": "Thornhold Drey",
-      "username": "KuKoNutz",
-      "elo": 1354
+      "username": "MajesticOnions",
+      "elo": 1366
     },
     {
       "faction": "Deepwood Groaks",
@@ -100,11 +105,6 @@
       "faction": "Savanna Elves",
       "username": "SILVANAGI",
       "elo": 1345
-    },
-    {
-      "faction": "Obsidian Dwarves",
-      "username": "david.long.974",
-      "elo": 1343
     },
     {
       "faction": "Fungal Dwarves",
@@ -129,7 +129,7 @@
     {
       "faction": "Tundra Orcs",
       "username": "Nesle",
-      "elo": 1327
+      "elo": 1328
     },
     {
       "faction": "Vanguards",
@@ -153,8 +153,8 @@
     },
     {
       "faction": "Polar Dwarves",
-      "username": "Orange Lazarus",
-      "elo": 1178
+      "username": "chronojj",
+      "elo": 1196
     },
     {
       "faction": "Mountain Vargath",
@@ -162,5 +162,5 @@
       "elo": 1167
     }
   ],
-  "fetched_at": "2026-12-06 14:56 UTC"
+  "fetched_at": "2026-12-07 17:57 UTC"
 }
