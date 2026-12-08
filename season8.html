@@ -15,6 +15,7 @@
   const GAP_OVERRIDE = 120;
   const PLAYIN_STACK_OFFSET_OVERRIDE = 50;
 </script>
+<script src="seasons.js"></script>
 <script src="bracket-engine.js"></script>
 </head>
 <body>
@@ -34,15 +35,7 @@
 <script>
 // ── Season identity ────────────────────────────────────────────────────────────
 const SEASON = 'Faction Masters Season 8';
-
-const NAV = [
-    { label: 'Season 9', href: 'index.html' },
-   { label: 'Season 8', href: 'index.html', active: true },
-  { label: 'Season 7', href: 'season7.html' },
-  { label: 'Season 6', href: 'season6.html' },
-  { label: 'Season 5', href: 'season5.html' },
-  { label: 'Season 4', href: 'season4.html' },
-];
+const CURRENT_SEASON = 8;
 
 // ── Factions ───────────────────────────────────────────────────────────────────
 // Add any new faction abbreviations here as they come up this season.
