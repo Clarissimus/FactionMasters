@@ -13,6 +13,7 @@
   // so the spacing between matches must be larger than that.
   const GAP_OVERRIDE = 30;
 </script>
+<script src="seasons.js"></script>
 <script src="bracket-engine.js"></script>
 </head>
 <body>
@@ -32,15 +33,7 @@
 <script>
 // ── Season identity ────────────────────────────────────────────────────────────
 const SEASON = 'Faction Masters Season 9';
-
-const NAV = [
-  { label: 'Season 9', href: 'season9.html', active: true },
-  { label: 'Season 8', href: 'season8.html' },
-  { label: 'Season 7', href: 'season7.html' },
-  { label: 'Season 6', href: 'season6.html' },
-  { label: 'Season 5', href: 'season5.html' },
-  { label: 'Season 4', href: 'season4.html' },
-];
+const CURRENT_SEASON = 9;
 
 // ── Factions ───────────────────────────────────────────────────────────────────
 const F = {
