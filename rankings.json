@@ -1,166 +1,166 @@
 {
-  "season": "Season 9",
+  "season": "Season 10",
   "top_players": [
     {
+      "faction": "Breakers",
+      "username": "SuperChicken",
+      "elo": 800
+    },
+    {
+      "faction": "Cave Goblins",
+      "username": "SuperChicken",
+      "elo": 800
+    },
+    {
       "faction": "Cloaks",
-      "username": "glokta",
-      "elo": 1593
+      "username": "DoubleDose",
+      "elo": 800
     },
     {
-      "faction": "Crimson Order",
-      "username": "HiddenKoji",
-      "elo": 1534
-    },
-    {
-      "faction": "Drakesun Rebellion",
-      "username": "kasper",
-      "elo": 1514
-    },
-    {
-      "faction": "Shadow Elves",
-      "username": "excile2127",
-      "elo": 1484
-    },
-    {
-      "faction": "Guild Dwarves",
-      "username": "SandDanGlokta",
-      "elo": 1455
+      "faction": "Eternal Council",
+      "username": "DoubleDose",
+      "elo": 800
     },
     {
       "faction": "Fallen Kingdom",
-      "username": "Dark-Thomy",
-      "elo": 1442
+      "username": "jan198888",
+      "elo": 800
+    },
+    {
+      "faction": "High Elves",
+      "username": "jan198888",
+      "elo": 800
     },
     {
       "faction": "Phoenix Elves",
-      "username": "HiddenKoji",
-      "elo": 1440
+      "username": "ConnorXuan",
+      "elo": 800
+    },
+    {
+      "faction": "Polar Dwarves",
+      "username": "HardyJoe",
+      "elo": 800
+    },
+    {
+      "faction": "Savanna Elves",
+      "username": "DoubleDose",
+      "elo": 800
+    },
+    {
+      "faction": "Skyspear Avians",
+      "username": "Airstone",
+      "elo": 800
+    },
+    {
+      "faction": "Tundra Orcs",
+      "username": "HardyJoe",
+      "elo": 800
+    },
+    {
+      "faction": "Vanguards",
+      "username": "NielNightSong",
+      "elo": 800
     },
     {
       "faction": "Sand Goblins",
-      "username": "MajesticOnions",
-      "elo": 1424
+      "username": "Musquitodadengue",
+      "elo": 800
     },
     {
-      "faction": "Breakers",
-      "username": "Radlaz",
-      "elo": 1416
-    },
-    {
-      "faction": "The Forged",
-      "username": "excile2127",
-      "elo": 1416
-    },
-    {
-      "faction": "The Filth",
-      "username": "M1ne",
-      "elo": 1394
-    },
-    {
-      "faction": "Spectral Conclave",
-      "username": "DeadSans",
-      "elo": 1383
+      "faction": "Swamp Orcs",
+      "username": "Airstone",
+      "elo": 800
     },
     {
       "faction": "Obsidian Dwarves",
       "username": "david.long.974",
-      "elo": 1380
+      "elo": 800
     },
     {
-      "faction": "Eternal Council",
-      "username": "excile2127",
-      "elo": 1378
-    },
-    {
-      "faction": "Cave Goblins",
-      "username": "DeadSans",
-      "elo": 1376
-    },
-    {
-      "faction": "Isle Vekkid",
-      "username": "excile2127",
-      "elo": 1371
-    },
-    {
-      "faction": "Thornhold Drey",
-      "username": "MajesticOnions",
-      "elo": 1366
-    },
-    {
-      "faction": "Deepwood Groaks",
-      "username": "HiddenKoji",
-      "elo": 1353
-    },
-    {
-      "faction": "High Elves",
-      "username": "AlexTheGreat",
-      "elo": 1352
-    },
-    {
-      "faction": "Swamp Orcs",
-      "username": "CH4MP",
-      "elo": 1347
-    },
-    {
-      "faction": "Savanna Elves",
-      "username": "SILVANAGI",
-      "elo": 1345
-    },
-    {
-      "faction": "Fungal Dwarves",
-      "username": "Bibadune",
-      "elo": 1342
+      "faction": "Shadow Elves",
+      "username": "Clarissimus",
+      "elo": 800
     },
     {
       "faction": "Wayfarers",
-      "username": "Cersei",
-      "elo": 1334
+      "username": "Woof",
+      "elo": 800
     },
     {
-      "faction": "Moonsteppe Wolves",
-      "username": "dqi",
-      "elo": 1331
-    },
-    {
-      "faction": "Shimmersea Fae",
-      "username": "excile2127",
-      "elo": 1329
-    },
-    {
-      "faction": "Tundra Orcs",
-      "username": "Nesle",
-      "elo": 1328
-    },
-    {
-      "faction": "Vanguards",
-      "username": "Nesle",
-      "elo": 1310
-    },
-    {
-      "faction": "Storm Goblins",
-      "username": "Milbo",
-      "elo": 1289
-    },
-    {
-      "faction": "Chosen Grove",
-      "username": "ShatteredWall",
-      "elo": 1241
-    },
-    {
-      "faction": "Skyspear Avians",
-      "username": "zzjmike17",
-      "elo": 1230
-    },
-    {
-      "faction": "Polar Dwarves",
-      "username": "chronojj",
-      "elo": 1196
+      "faction": "Crimson Order",
+      "username": "SuperChicken",
+      "elo": 800
     },
     {
       "faction": "Mountain Vargath",
-      "username": "onebe",
-      "elo": 1167
+      "username": "goatier",
+      "elo": 800
+    },
+    {
+      "faction": "Deepwood Groaks",
+      "username": "fedpererushev",
+      "elo": 800
+    },
+    {
+      "faction": "The Forged",
+      "username": "GnagTheNameless",
+      "elo": 800
+    },
+    {
+      "faction": "Shimmersea Fae",
+      "username": "FaboZouF",
+      "elo": 800
+    },
+    {
+      "faction": "Storm Goblins",
+      "username": "Brushy",
+      "elo": 800
+    },
+    {
+      "faction": "The Filth",
+      "username": "skipd",
+      "elo": 800
+    },
+    {
+      "faction": "Chosen Grove",
+      "username": "SuperChicken",
+      "elo": 800
+    },
+    {
+      "faction": "Isle Vekkid",
+      "username": "Entermatrix",
+      "elo": 800
+    },
+    {
+      "faction": "Drakesun Rebellion",
+      "username": "THCfabs",
+      "elo": 800
+    },
+    {
+      "faction": "Guild Dwarves",
+      "username": "Clarissimus",
+      "elo": 800
+    },
+    {
+      "faction": "Moonsteppe Wolves",
+      "username": "THCfabs",
+      "elo": 800
+    },
+    {
+      "faction": "Thornhold Drey",
+      "username": "Grogesmaga",
+      "elo": 800
+    },
+    {
+      "faction": "Goblin Circus",
+      "username": "jarthurellis",
+      "elo": 800
+    },
+    {
+      "faction": "Empyreal Avians",
+      "username": "jarthurellis",
+      "elo": 800
     }
   ],
-  "fetched_at": "2026-12-07 17:57 UTC"
+  "fetched_at": "2026-12-08 17:28 UTC"
 }
