@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faction Masters Season 9 Results</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@400;600&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<script>
+  // 32 competitors, 16 first-round matches, no play-ins.
+  // Each first-round match cell is ~112px tall (including the Watch row),
+  // so the spacing between matches must be larger than that.
+  const GAP_OVERRIDE = 30;
+</script>
+<script src="bracket-engine.js"></script>
+</head>
+<body>
+<div class="page-wrap">
+  <nav></nav>
+  <header>
+    <div class="crest">⚔️</div>
+    <h1></h1>
+    <div class="divider"></div>
+  </header>
+  <div class="controls">
+    <button class="btn" onclick="revealAll()">Reveal All</button>
+    <button class="btn" onclick="hideAll()">Hide All</button>
+  </div>
+  <div class="bracket-outer" id="bracket"></div>
+</div>
+<script>
+// ── Season identity ────────────────────────────────────────────────────────────
+const SEASON = 'Faction Masters Season 9';
+
+const NAV = [
+  { label: 'Season 9', href: 'season9.html', active: true },
+  { label: 'Season 8', href: 'season8.html' },
+  { label: 'Season 7', href: 'season7.html' },
+  { label: 'Season 6', href: 'season6.html' },
+  { label: 'Season 5', href: 'season5.html' },
+  { label: 'Season 4', href: 'season4.html' },
+];
+
+// ── Factions ───────────────────────────────────────────────────────────────────
+const F = {
+  DG:'Deepwood Groaks', FD:'Fungal Dwarves',   VG:'Vanguards',
+  FK:'Fallen Kingdom',  CO:'Crimson Order',    FO:'The Forged',
+  MV:'Mountain Vargath',EC:'Eternal Council',  PE:'Phoenix Elves',
+  WF:'Wayfarers',       SO:'Swamp Orcs',       CL:'Cloaks',
+  PD:'Polar Dwarves',   CG:'Cave Goblins',     TO:'Tundra Orcs',
+  SE:'Savanna Elves',   OD:'Obsidian Dwarves', SH:'Shadow Elves',
+  HE:'High Elves',      SA:'Skyspear Avians',  SG:'Sand Goblins',
+  BR:'Breakers',        ST:'Storm Goblins',    SF:'Shimmersea Fae',
+  FL:'The Filth',       CH:'Chosen Grove',     IV:'Isle Vekkid',
+  SC:'Spectral Conclave', GD:'Guild Dwarves',  DR:'Drakesun Rebellion'
+};
+
+// ── Match data ─────────────────────────────────────────────────────────────────
+// Game numbering:
+//   game1–game15  → left side  (R1: 1–8, R2: 9–12, QF: 13–14, SF: 15)
+//   game16–game30 → right side (R1: 16–23, R2: 24–27, QF: 28–29, SF: 30)
+//   game31        → final
+//
+// First-round seeding (same as the season 9 preview):
+//   Left:  1v32, 16v17, 8v25, 9v24, 4v29, 13v20, 5v28, 12v21
+//   Right: 2v31, 15v18, 7v26, 10v23, 3v30, 14v19, 6v27, 11v22
+//
+// To fill in a known competitor:  MATCHES.game1.top = p(1, 'Name', 'FAC');
+// To add a video:                 MATCHES.game1.yt  = 'https://youtu.be/...';
+// Faction-alliance / no-game:     MATCHES.game1.type = 'no_game';  (or 'alliance')
+
+const MATCHES = {};
+for (let i = 1; i <= 31; i++) MATCHES['game' + i] = { top: null, bot: null };
+
+const CHAMPION = null; // set to p(seed, 'Name', 'FAC') once the season concludes
+
+// ── Layout helpers ─────────────────────────────────────────────────────────────
+// Builds one half of the bracket (4 rounds). Returns the columns plus the
+// semifinal match, which feeds the final.
+function buildHalf(startGame, sideH) {
+  const names  = ['First Round', 'Second Round', 'Quarterfinal', 'Semifinal'];
+  const counts = [8, 4, 2, 1];
+  const r1Tops = anchorTopPx(8);
+  const cols   = [];
+  let game = startGame;
+  let prevWraps = null, prevTops = null;
+
+  counts.forEach((n, r) => {
+    const wraps = [], tops = [];
+    for (let i = 0; i < n; i++) {
+      const id = 'game' + game++;
+      if (r === 0) {
+        wraps.push(buildMatch(id, null, null, true, true));
+        tops.push(r1Tops[i]);
+      } else {
+        // Feeder winners are placeholders (_topEl). Once you know who won
+        // a feeder match, point these at ._botEl if the winner is in the bottom slot.
+        const topSrc = prevWraps[2 * i]._topEl;
+        const botSrc = prevWraps[2 * i + 1]._topEl;
+        wraps.push(buildMatch(id, topSrc, botSrc, false, false));
+        tops.push(centredBetweenMatches(prevTops[2 * i], prevTops[2 * i + 1]));
+      }
+    }
+    const col = buildCol(names[r], sideH);
+    wraps.forEach((w, i) => addToCol(col, w, tops[i]));
+    cols.push(col);
+    prevWraps = wraps;
+    prevTops  = tops;
+  });
+
+  return { cols, semi: prevWraps[0] };
+}
+
+// ── Render ─────────────────────────────────────────────────────────────────────
+function render() {
+  const sideH = 8 * BAND; // 8 first-round matches per side
+
+  const left  = buildHalf(1,  sideH);
+  const right = buildHalf(16, sideH);
+
+  const w_final = buildMatch('game31', left.semi._topEl, right.semi._topEl, false, false);
+
+  mountBracket(left.cols, right.cols, w_final, sideH);
+}
+</script>
+</body>
+</html>
