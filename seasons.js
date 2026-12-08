@@ -5,9 +5,8 @@ const SEASON_FIRST  = 4;    // oldest season in the nav
 const SEASON_LATEST = 10;   // newest season in the nav
 
 // Only list exceptions to the default filename "season<N>.html"
-// const SEASON_FILES = {
-//   9: 'index.html',          // season 9 currently lives at index.html
-// };
+const SEASON_FILES = {
+};
 
 // ── Helpers ────────────────────────────────────────────────────────────────
 function seasonHref(n) {
