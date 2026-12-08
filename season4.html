@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@400;600&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<script src="seasons.js"></script>
 <script src="bracket-engine.js"></script>
 </head>
 <body>
@@ -26,15 +27,7 @@
 <script>
 // ── Season identity ────────────────────────────────────────────────────────────
 const SEASON = 'Faction Masters Season 4';
-
-const NAV = [
-  { label: 'Season 9', href: 'index.html' },
-  { label: 'Season 8', href: 'season8.html' },
-  { label: 'Season 7', href: 'season7.html' },
-  { label: 'Season 6', href: 'season6.html' },
-  { label: 'Season 5', href: 'season5.html' },
-  { label: 'Season 4', href: 'season4.html', active: true },
-];
+const CURRENT_SEASON = 4;
 
 // ── Factions ───────────────────────────────────────────────────────────────────
 const F = {
