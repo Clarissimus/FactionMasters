@@ -14,6 +14,7 @@
   const GAP_OVERRIDE = 150;
   const PLAYIN_STACK_OFFSET_OVERRIDE = 60;
 </script>
+<script src="seasons.js"></script>
 <script src="bracket-engine.js"></script>
 </head>
 <body>
@@ -33,15 +34,7 @@
 <script>
 // ── Season identity ────────────────────────────────────────────────────────────
 const SEASON = 'Faction Masters Season 7';
-
-const NAV = [
-   { label: 'Season 9', href: 'index.html' },
-  { label: 'Season 8', href: 'season8.html' },
-  { label: 'Season 7', href: 'season7.html', active: true },
-  { label: 'Season 6', href: 'season6.html' },
-  { label: 'Season 5', href: 'season5.html' },
-  { label: 'Season 4', href: 'season4.html' },
-];
+const CURRENT_SEASON = 7;
 
 // ── Factions ───────────────────────────────────────────────────────────────────
 const F = {
