@@ -93,7 +93,7 @@ def fetch_rankings():
     top_players.sort(key=lambda x: x["elo"], reverse=True)
 
     # Pad to 32 with BYE entries if needed
-    while len(top_players) < 32:
+    while len(top_players) < 34:
         top_players.append({
             "faction":  "BYE",
             "username": "BYE",
