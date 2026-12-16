@@ -4,22 +4,32 @@
     {
       "faction": "Crimson Order",
       "username": "HiddenKoji",
-      "elo": 1480
+      "elo": 1475
     },
     {
       "faction": "Cloaks",
       "username": "glokta",
-      "elo": 1462
+      "elo": 1458
     },
     {
       "faction": "Drakesun Rebellion",
       "username": "kasper",
-      "elo": 1402
+      "elo": 1409
     },
     {
       "faction": "Shadow Elves",
       "username": "Meiga",
-      "elo": 1400
+      "elo": 1399
+    },
+    {
+      "faction": "Shimmersea Fae",
+      "username": "excile2127",
+      "elo": 1384
+    },
+    {
+      "faction": "Guild Dwarves",
+      "username": "MajesticOnions",
+      "elo": 1384
     },
     {
       "faction": "Phoenix Elves",
@@ -27,29 +37,19 @@
       "elo": 1383
     },
     {
-      "faction": "Guild Dwarves",
-      "username": "Thiriok",
-      "elo": 1381
-    },
-    {
       "faction": "The Forged",
       "username": "excile2127",
-      "elo": 1380
-    },
-    {
-      "faction": "Shimmersea Fae",
-      "username": "excile2127",
-      "elo": 1372
+      "elo": 1379
     },
     {
       "faction": "Breakers",
       "username": "DeadSans",
-      "elo": 1367
+      "elo": 1366
     },
     {
       "faction": "High Elves",
       "username": "AlexTheGreat",
-      "elo": 1358
+      "elo": 1357
     },
     {
       "faction": "Isle Vekkid",
@@ -58,22 +58,22 @@
     },
     {
       "faction": "Sand Goblins",
-      "username": "MajesticOnions",
-      "elo": 1354
+      "username": "narookoo",
+      "elo": 1351
     },
     {
       "faction": "Fungal Dwarves",
       "username": "Bibadune",
-      "elo": 1327
-    },
-    {
-      "faction": "The Filth",
-      "username": "AstroWild",
-      "elo": 1318
+      "elo": 1329
     },
     {
       "faction": "Goblin Circus",
       "username": "MajesticOnions",
+      "elo": 1319
+    },
+    {
+      "faction": "The Filth",
+      "username": "AstroWild",
       "elo": 1318
     },
     {
@@ -89,7 +89,7 @@
     {
       "faction": "Fallen Kingdom",
       "username": "Dark-Thomy",
-      "elo": 1302
+      "elo": 1298
     },
     {
       "faction": "Deepwood Groaks",
@@ -99,17 +99,17 @@
     {
       "faction": "Swamp Orcs",
       "username": "CH4MP",
-      "elo": 1279
+      "elo": 1277
     },
     {
       "faction": "Cave Goblins",
       "username": "Physch",
-      "elo": 1260
+      "elo": 1267
     },
     {
       "faction": "Vanguards",
       "username": "Meiga",
-      "elo": 1258
+      "elo": 1265
     },
     {
       "faction": "Savanna Elves",
@@ -119,42 +119,42 @@
     {
       "faction": "Spectral Conclave",
       "username": "DemiAce",
-      "elo": 1224
+      "elo": 1225
     },
     {
       "faction": "Obsidian Dwarves",
       "username": "CH4MP",
-      "elo": 1215
+      "elo": 1213
     },
     {
       "faction": "Moonsteppe Wolves",
       "username": "CH4MP",
-      "elo": 1199
-    },
-    {
-      "faction": "Eternal Council",
-      "username": "Devlinfish",
-      "elo": 1194
-    },
-    {
-      "faction": "Skyspear Avians",
-      "username": "Devlinfish",
-      "elo": 1188
+      "elo": 1196
     },
     {
       "faction": "Chosen Grove",
       "username": "narookoo",
-      "elo": 1188
+      "elo": 1190
     },
     {
       "faction": "Empyreal Avians",
-      "username": "InsaneSeishiro",
-      "elo": 1165
+      "username": "Nozy",
+      "elo": 1182
+    },
+    {
+      "faction": "Eternal Council",
+      "username": "Devlinfish",
+      "elo": 1177
     },
     {
       "faction": "Tundra Orcs",
       "username": "GuyTarsech",
       "elo": 1164
+    },
+    {
+      "faction": "Skyspear Avians",
+      "username": "DrWolf",
+      "elo": 1160
     },
     {
       "faction": "Polar Dwarves",
@@ -164,7 +164,7 @@
     {
       "faction": "Storm Goblins",
       "username": "zavorio",
-      "elo": 1146
+      "elo": 1145
     },
     {
       "faction": "Mountain Vargath",
@@ -172,5 +172,5 @@
       "elo": 1139
     }
   ],
-  "fetched_at": "2026-12-14 23:59 UTC"
+  "fetched_at": "2026-12-16 01:46 UTC"
 }
