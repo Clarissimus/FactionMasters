@@ -4,22 +4,27 @@
     {
       "faction": "Cloaks",
       "username": "glokta",
-      "elo": 1451
+      "elo": 1447
     },
     {
       "faction": "Crimson Order",
       "username": "HiddenKoji",
-      "elo": 1451
-    },
-    {
-      "faction": "Drakesun Rebellion",
-      "username": "kasper",
-      "elo": 1402
+      "elo": 1444
     },
     {
       "faction": "Shadow Elves",
       "username": "Meiga",
-      "elo": 1399
+      "elo": 1398
+    },
+    {
+      "faction": "Drakesun Rebellion",
+      "username": "kasper",
+      "elo": 1389
+    },
+    {
+      "faction": "Sand Goblins",
+      "username": "MajesticOnions",
+      "elo": 1383
     },
     {
       "faction": "Shimmersea Fae",
@@ -37,19 +42,9 @@
       "elo": 1375
     },
     {
-      "faction": "Sand Goblins",
-      "username": "MajesticOnions",
-      "elo": 1374
-    },
-    {
       "faction": "Guild Dwarves",
       "username": "Thiriok",
       "elo": 1366
-    },
-    {
-      "faction": "The Filth",
-      "username": "M1ne",
-      "elo": 1365
     },
     {
       "faction": "High Elves",
@@ -59,67 +54,72 @@
     {
       "faction": "Breakers",
       "username": "DeadSans",
-      "elo": 1354
+      "elo": 1352
     },
     {
       "faction": "Isle Vekkid",
       "username": "excile2127",
-      "elo": 1353
+      "elo": 1351
+    },
+    {
+      "faction": "The Filth",
+      "username": "AstroWild",
+      "elo": 1341
     },
     {
       "faction": "Fungal Dwarves",
       "username": "Bibadune",
-      "elo": 1317
+      "elo": 1329
     },
     {
       "faction": "Fallen Kingdom",
       "username": "Dark-Thomy",
-      "elo": 1312
+      "elo": 1311
     },
     {
       "faction": "Wayfarers",
       "username": "Cersei",
-      "elo": 1309
+      "elo": 1311
     },
     {
       "faction": "Thornhold Drey",
       "username": "iamnly",
-      "elo": 1306
+      "elo": 1304
     },
     {
       "faction": "Deepwood Groaks",
       "username": "HiddenKoji",
-      "elo": 1292
-    },
-    {
-      "faction": "Cave Goblins",
-      "username": "Physch",
-      "elo": 1282
-    },
-    {
-      "faction": "Swamp Orcs",
-      "username": "CH4MP",
-      "elo": 1276
+      "elo": 1290
     },
     {
       "faction": "Vanguards",
       "username": "Meiga",
-      "elo": 1241
+      "elo": 1287
+    },
+    {
+      "faction": "Swamp Orcs",
+      "username": "CH4MP",
+      "elo": 1274
+    },
+    {
+      "faction": "Empyreal Avians",
+      "username": "Allies",
+      "elo": 1259
+    },
+    {
+      "faction": "Cave Goblins",
+      "username": "Physch",
+      "elo": 1253
     },
     {
       "faction": "Savanna Elves",
       "username": "DrWolf",
-      "elo": 1239
+      "elo": 1238
     },
     {
       "faction": "Goblin Circus",
       "username": "tyt123",
       "elo": 1231
-    },
-    {
-      "faction": "Empyreal Avians",
-      "username": "Allies",
-      "elo": 1230
     },
     {
       "faction": "Spectral Conclave",
@@ -129,22 +129,27 @@
     {
       "faction": "Obsidian Dwarves",
       "username": "CH4MP",
-      "elo": 1206
-    },
-    {
-      "faction": "Moonsteppe Wolves",
-      "username": "Oakward",
-      "elo": 1196
+      "elo": 1205
     },
     {
       "faction": "Chosen Grove",
       "username": "narookoo",
-      "elo": 1182
+      "elo": 1196
+    },
+    {
+      "faction": "Moonsteppe Wolves",
+      "username": "Oakward",
+      "elo": 1194
     },
     {
       "faction": "Eternal Council",
       "username": "SneezingMerilious",
-      "elo": 1173
+      "elo": 1170
+    },
+    {
+      "faction": "Polar Dwarves",
+      "username": "david.long.974",
+      "elo": 1165
     },
     {
       "faction": "Mountain Vargath",
@@ -162,15 +167,10 @@
       "elo": 1159
     },
     {
-      "faction": "Polar Dwarves",
-      "username": "Orange Lazarus",
-      "elo": 1152
-    },
-    {
       "faction": "Storm Goblins",
       "username": "zavorio",
-      "elo": 1143
+      "elo": 1140
     }
   ],
-  "fetched_at": "2026-12-19 11:16 UTC"
+  "fetched_at": "2026-12-20 11:25 UTC"
 }
