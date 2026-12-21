@@ -4,27 +4,27 @@
     {
       "faction": "Cloaks",
       "username": "glokta",
-      "elo": 1447
+      "elo": 1440
     },
     {
       "faction": "Crimson Order",
       "username": "HiddenKoji",
-      "elo": 1444
+      "elo": 1435
+    },
+    {
+      "faction": "Drakesun Rebellion",
+      "username": "kasper",
+      "elo": 1400
+    },
+    {
+      "faction": "Sand Goblins",
+      "username": "MajesticOnions",
+      "elo": 1399
     },
     {
       "faction": "Shadow Elves",
       "username": "Meiga",
       "elo": 1398
-    },
-    {
-      "faction": "Drakesun Rebellion",
-      "username": "kasper",
-      "elo": 1389
-    },
-    {
-      "faction": "Sand Goblins",
-      "username": "MajesticOnions",
-      "elo": 1383
     },
     {
       "faction": "Shimmersea Fae",
@@ -39,12 +39,12 @@
     {
       "faction": "The Forged",
       "username": "excile2127",
-      "elo": 1375
+      "elo": 1373
     },
     {
       "faction": "Guild Dwarves",
       "username": "Thiriok",
-      "elo": 1366
+      "elo": 1368
     },
     {
       "faction": "High Elves",
@@ -52,54 +52,59 @@
       "elo": 1356
     },
     {
-      "faction": "Breakers",
-      "username": "DeadSans",
-      "elo": 1352
+      "faction": "The Filth",
+      "username": "AstroWild",
+      "elo": 1355
     },
     {
       "faction": "Isle Vekkid",
       "username": "excile2127",
-      "elo": 1351
+      "elo": 1352
     },
     {
-      "faction": "The Filth",
-      "username": "AstroWild",
-      "elo": 1341
-    },
-    {
-      "faction": "Fungal Dwarves",
-      "username": "Bibadune",
-      "elo": 1329
+      "faction": "Breakers",
+      "username": "DeadSans",
+      "elo": 1344
     },
     {
       "faction": "Fallen Kingdom",
       "username": "Dark-Thomy",
-      "elo": 1311
+      "elo": 1329
+    },
+    {
+      "faction": "Fungal Dwarves",
+      "username": "Bibadune",
+      "elo": 1328
     },
     {
       "faction": "Wayfarers",
       "username": "Cersei",
-      "elo": 1311
+      "elo": 1310
     },
     {
       "faction": "Thornhold Drey",
       "username": "iamnly",
-      "elo": 1304
-    },
-    {
-      "faction": "Deepwood Groaks",
-      "username": "HiddenKoji",
-      "elo": 1290
+      "elo": 1303
     },
     {
       "faction": "Vanguards",
       "username": "Meiga",
-      "elo": 1287
+      "elo": 1289
+    },
+    {
+      "faction": "Deepwood Groaks",
+      "username": "HiddenKoji",
+      "elo": 1288
     },
     {
       "faction": "Swamp Orcs",
       "username": "CH4MP",
-      "elo": 1274
+      "elo": 1269
+    },
+    {
+      "faction": "Obsidian Dwarves",
+      "username": "meee",
+      "elo": 1261
     },
     {
       "faction": "Empyreal Avians",
@@ -109,7 +114,7 @@
     {
       "faction": "Cave Goblins",
       "username": "Physch",
-      "elo": 1253
+      "elo": 1254
     },
     {
       "faction": "Savanna Elves",
@@ -119,7 +124,7 @@
     {
       "faction": "Goblin Circus",
       "username": "tyt123",
-      "elo": 1231
+      "elo": 1230
     },
     {
       "faction": "Spectral Conclave",
@@ -127,50 +132,45 @@
       "elo": 1225
     },
     {
-      "faction": "Obsidian Dwarves",
+      "faction": "Moonsteppe Wolves",
       "username": "CH4MP",
-      "elo": 1205
-    },
-    {
-      "faction": "Chosen Grove",
-      "username": "narookoo",
       "elo": 1196
     },
     {
-      "faction": "Moonsteppe Wolves",
-      "username": "Oakward",
-      "elo": 1194
-    },
-    {
-      "faction": "Eternal Council",
-      "username": "SneezingMerilious",
-      "elo": 1170
+      "faction": "Chosen Grove",
+      "username": "GnagTheNameless",
+      "elo": 1179
     },
     {
       "faction": "Polar Dwarves",
       "username": "david.long.974",
-      "elo": 1165
+      "elo": 1175
+    },
+    {
+      "faction": "Eternal Council",
+      "username": "SneezingMerilious",
+      "elo": 1169
     },
     {
       "faction": "Mountain Vargath",
       "username": "P0MMES",
-      "elo": 1165
+      "elo": 1164
     },
     {
       "faction": "Tundra Orcs",
       "username": "GuyTarsech",
-      "elo": 1163
+      "elo": 1162
     },
     {
       "faction": "Skyspear Avians",
       "username": "DrWolf",
-      "elo": 1159
+      "elo": 1157
     },
     {
       "faction": "Storm Goblins",
       "username": "zavorio",
-      "elo": 1140
+      "elo": 1139
     }
   ],
-  "fetched_at": "2026-12-20 11:25 UTC"
+  "fetched_at": "2026-12-21 13:53 UTC"
 }
