@@ -65,7 +65,58 @@ const F = {
 // Faction-alliance / no-game:     MATCHES.game1.type = 'no_game';  (or 'alliance')
 
 const MATCHES = {};
-for (let i = 1; i <= 31; i++) MATCHES['game' + i] = { top: null, bot: null };
+// ── Round 1: Left side ─────────────────────────────────────────────────────────
+MATCHES.game1.top  = p(1,  'glokta', 'CL');
+MATCHES.game1.bot  = p(32, 'Pursewarden', 'DG');
+
+MATCHES.game2.top  = p(16, 'CH4MP', 'SO');
+MATCHES.game2.bot  = p(17, 'SILVANAGI', 'SE');
+
+MATCHES.game3.top  = p(8,  'Radlaz', 'BR');
+MATCHES.game3.bot  = p(25, 'LCANELA', 'VG');
+
+MATCHES.game4.top  = p(9,  'M1ne', 'FL');
+MATCHES.game4.bot  = p(24, 'AstroWild', 'MW');
+
+MATCHES.game5.top  = p(4,  'MajesticOnions', 'GD');
+MATCHES.game5.bot  = p(29, 'OrangeLazarus', 'PD');
+
+MATCHES.game6.top  = p(13, 'Deadsans', 'CG');
+MATCHES.game6.bot  = p(20, 'excile2127', 'SF');
+
+MATCHES.game7.top  = p(5,  'MajesticOnions', 'SG');
+MATCHES.game7.bot  = p(28, 'CH4MP', 'PE');
+
+MATCHES.game8.top  = p(12, 'excile2127', 'EC');
+MATCHES.game8.bot  = p(21, 'Nesle', 'TO');
+
+// ── Round 1: Right side ────────────────────────────────────────────────────────
+MATCHES.game16.top = p(2,  'kasper', 'DR');
+MATCHES.game16.bot = p(31, 'onebe', 'MV');
+
+MATCHES.game17.top = p(15, 'AlexTheGreat', 'HE');
+MATCHES.game17.bot = p(18, 'Bibadune', 'FD');
+
+MATCHES.game18.top = p(7,  'excile2127', 'FO');
+MATCHES.game18.bot = p(26, 'CH4MP', 'OD');
+
+MATCHES.game19.top = p(10, 'Deadsans', 'SC');
+MATCHES.game19.bot = p(23, 'Milbo', 'ST');
+
+MATCHES.game20.top = p(3,  'excile2127', 'SH');
+MATCHES.game20.bot = p(30, 'Devlinfish', 'SA');
+
+MATCHES.game21.top = p(14, 'MajesticOnions', 'TD');
+MATCHES.game21.bot = p(19, 'Cersei', 'WF');
+
+MATCHES.game22.top = p(6,  'Dark-Thomy', 'FK');
+MATCHES.game22.bot = p(27, 'narookoo', 'CH');
+
+MATCHES.game23.top = p(11, 'excile2127', 'IV');
+MATCHES.game23.bot = p(22, 'DarkWolf', 'CO');
+
+// ── Champion: left unset until the season concludes ────────────────────────────
+// const CHAMPION = p(seed, 'Name', 'FAC');
 
 const CHAMPION = null; // set to p(seed, 'Name', 'FAC') once the season concludes
 
