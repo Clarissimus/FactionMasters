@@ -65,6 +65,7 @@ const F = {
 // Faction-alliance / no-game:     MATCHES.game1.type = 'no_game';  (or 'alliance')
 
 const MATCHES = {};
+for (let i = 1; i <= 31; i++) MATCHES['game' + i] = { top: null, bot: null };
 // ── Round 1: Left side ─────────────────────────────────────────────────────────
 MATCHES.game1.top  = p(1,  'glokta', 'CL');
 MATCHES.game1.bot  = p(32, 'Pursewarden', 'DG');
