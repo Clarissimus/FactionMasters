@@ -51,10 +51,9 @@ const F = {
 };
 
 // ── Match data ─────────────────────────────────────────────────────────────────
-// Game numbering:
-//   game1–game15  → left side  (R1: 1–8, R2: 9–12, QF: 13–14, SF: 15)
-//   game16–game30 → right side (R1: 16–23, R2: 24–27, QF: 28–29, SF: 30)
-//   game31        → final
+// Game numbering (round by round, left then right):
+//   R1: 1–8 (L), 9–16 (R) | R2: 17–20 (L), 21–24 (R)
+//   QF: 25–26 (L), 27–28 (R) | SF: 29 (L), 30 (R) | Final: 31
 //
 // First-round seeding (same as the season 9 preview):
 //   Left:  1v32, 16v17, 8v25, 9v24, 4v29, 13v20, 5v28, 12v21
@@ -93,81 +92,106 @@ MATCHES.game7.bot  = p(28, 'CH4MP', 'PE');
 MATCHES.game8.top  = p(12, 'excile2127', 'EC');
 MATCHES.game8.bot  = p(21, 'Nesle', 'TO');
 
-// ── Round 1: Right side ────────────────────────────────────────────────────────
-MATCHES.game16.top = p(2,  'kasper', 'DR');
-MATCHES.game16.bot = p(31, 'onebe', 'MV');
+// ── Round 1: Right side (game9–16) ─────────────────────────────────────────────
+MATCHES.game9.top  = p(2,  'kasper', 'DR');
+MATCHES.game9.bot  = p(31, 'onebe', 'MV');
 
-MATCHES.game17.top = p(15, 'AlexTheGreat', 'HE');
-MATCHES.game17.bot = p(18, 'Bibadune', 'FD');
+MATCHES.game10.top = p(15, 'AlexTheGreat', 'HE');
+MATCHES.game10.bot = p(18, 'Bibadune', 'FD');
 
-MATCHES.game18.top = p(7,  'excile2127', 'FO');
-MATCHES.game18.bot = p(26, 'CH4MP', 'OD');
+MATCHES.game11.top = p(7,  'excile2127', 'FO');
+MATCHES.game11.bot = p(26, 'CH4MP', 'OD');
 
-MATCHES.game19.top = p(10, 'Deadsans', 'SC');
-MATCHES.game19.bot = p(23, 'Milbo', 'ST');
+MATCHES.game12.top = p(10, 'Deadsans', 'SC');
+MATCHES.game12.bot = p(23, 'Milbo', 'ST');
 
-MATCHES.game20.top = p(3,  'excile2127', 'SH');
-MATCHES.game20.bot = p(30, 'Devlinfish', 'SA');
+MATCHES.game13.top = p(3,  'excile2127', 'SH');
+MATCHES.game13.bot = p(30, 'Devlinfish', 'SA');
 
-MATCHES.game21.top = p(14, 'MajesticOnions', 'TD');
-MATCHES.game21.bot = p(19, 'Cersei', 'WF');
+MATCHES.game14.top = p(14, 'MajesticOnions', 'TD');
+MATCHES.game14.bot = p(19, 'Cersei', 'WF');
 
-MATCHES.game22.top = p(6,  'Dark-Thomy', 'FK');
-MATCHES.game22.bot = p(27, 'narookoo', 'CH');
+MATCHES.game15.top = p(6,  'Dark-Thomy', 'FK');
+MATCHES.game15.bot = p(27, 'narookoo', 'CH');
 
-MATCHES.game23.top = p(11, 'excile2127', 'IV');
-MATCHES.game23.bot = p(22, 'DarkWolf', 'CO');
+MATCHES.game16.top = p(11, 'excile2127', 'IV');
+MATCHES.game16.bot = p(22, 'DarkWolf', 'CO');
 
-// ── Champion: left unset until the season concludes ────────────────────────────
-// const CHAMPION = p(seed, 'Name', 'FAC');
+MATCHES.game17.top  = p(1,  'glokta', 'CL');
 
-const CHAMPION = null; // set to p(seed, 'Name', 'FAC') once the season concludes
+// ── Champion: set to p(seed, 'Name', 'FAC') once the season concludes ─────────
+const CHAMPION = null;
+  
+// ── Game numbering ─────────────────────────────────────────────────────────────
+const ROUND_START = [1, 17, 25, 29];
+const ROUND_COUNT = [8, 4, 2, 1];
+const ROUND_NAMES = ['First Round', 'Second Round', 'Quarterfinal', 'Semifinal'];
+
+function gameId(round, side, i) {
+  return 'game' + (ROUND_START[round] + side * ROUND_COUNT[round] + i);
+}
+
+// ── Winner wiring ──────────────────────────────────────────────────────────────
+// Which slot a match's winner sits in: 'top' or 'bot'.
+// Unplayed matches default to 'top'.
+function winnerSlot(id) {
+  const m = MATCHES[id];
+  if (!m || m.winner == null) return 'top';
+  if (m.top && m.winner === m.top.seed) return 'top';
+  return 'bot';
+}
+
+// The element to feed into the next match: the winner's slot on the feeder.
+function feederEl(wrap, id) {
+  return winnerSlot(id) === 'top' ? wrap._topEl : wrap._botEl;
+}
 
 // ── Layout helpers ─────────────────────────────────────────────────────────────
-// Builds one half of the bracket (4 rounds). Returns the columns plus the
-// semifinal match, which feeds the final.
-function buildHalf(startGame, sideH) {
-  const names  = ['First Round', 'Second Round', 'Quarterfinal', 'Semifinal'];
-  const counts = [8, 4, 2, 1];
-  const r1Tops = anchorTopPx(8);
-  const cols   = [];
-  let game = startGame;
-  let prevWraps = null, prevTops = null;
+// Builds one half of the bracket (4 rounds). side: 0 = left, 1 = right.
+function buildHalf(side, sideH) {
+  const r1Tops = anchorTopPx(ROUND_COUNT[0]);
+  const cols = [];
+  let prevWraps = null, prevTops = null, prevIds = null;
 
-  counts.forEach((n, r) => {
-    const wraps = [], tops = [];
+  ROUND_COUNT.forEach((n, r) => {
+    const wraps = [], tops = [], ids = [];
     for (let i = 0; i < n; i++) {
-      const id = 'game' + game++;
+      const id = gameId(r, side, i);
+      ids.push(id);
       if (r === 0) {
         wraps.push(buildMatch(id, null, null, true, true));
         tops.push(r1Tops[i]);
       } else {
-        // Feeder winners are placeholders (_topEl). Once you know who won
-        // a feeder match, point these at ._botEl if the winner is in the bottom slot.
-        const topSrc = prevWraps[2 * i]._topEl;
-        const botSrc = prevWraps[2 * i + 1]._topEl;
+        const topSrc = feederEl(prevWraps[2 * i],     prevIds[2 * i]);
+        const botSrc = feederEl(prevWraps[2 * i + 1], prevIds[2 * i + 1]);
         wraps.push(buildMatch(id, topSrc, botSrc, false, false));
         tops.push(centredBetweenMatches(prevTops[2 * i], prevTops[2 * i + 1]));
       }
     }
-    const col = buildCol(names[r], sideH);
+    const col = buildCol(ROUND_NAMES[r], sideH);
     wraps.forEach((w, i) => addToCol(col, w, tops[i]));
     cols.push(col);
     prevWraps = wraps;
-    prevTops  = tops;
+    prevTops = tops;
+    prevIds = ids;
   });
 
-  return { cols, semi: prevWraps[0] };
+  return { cols, semi: prevWraps[0], semiId: prevIds[0] };
 }
 
 // ── Render ─────────────────────────────────────────────────────────────────────
 function render() {
   const sideH = 8 * BAND; // 8 first-round matches per side
 
-  const left  = buildHalf(1,  sideH);
-  const right = buildHalf(16, sideH);
+  const left  = buildHalf(0, sideH);
+  const right = buildHalf(1, sideH);
 
-  const w_final = buildMatch('game31', left.semi._topEl, right.semi._topEl, false, false);
+  const w_final = buildMatch(
+    'game31',
+    feederEl(left.semi,  left.semiId),
+    feederEl(right.semi, right.semiId),
+    false, false
+  );
 
   mountBracket(left.cols, right.cols, w_final, sideH);
 }
